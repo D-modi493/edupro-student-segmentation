@@ -104,6 +104,22 @@ st.markdown(
     div[data-testid="stMetricValue"] {
         color: #00f2fe !important;
     }
+
+    /* Metric label — multiple selectors to guarantee override */
+    div[data-testid="stMetric"] label,
+    div[data-testid="stMetric"] label p,
+    div[data-testid="stMetricLabel"],
+    div[data-testid="stMetricLabel"] p,
+    div[data-testid="stMetricLabel"] div,
+    [data-testid="stMetricLabel"] {
+        color: #cbd5e1 !important;
+        -webkit-text-fill-color: #cbd5e1 !important;
+        font-weight: 600 !important;
+        font-size: 0.8rem !important;
+        letter-spacing: 0.05em !important;
+        text-transform: uppercase !important;
+        opacity: 1 !important;
+    }
     </style>
     """,
     unsafe_allow_html=True
